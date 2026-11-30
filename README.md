@@ -1,25 +1,46 @@
 # 👋 Hi, I'm Shane
 
-A map of my own projects, grouped by theme.
+A map of my own projects, grouped by theme. Click a category to expand it.
 
-## 🌍 Geospatial Science
+<details>
+<summary><b>🌍 Geospatial Science</b> &nbsp;·&nbsp; 27 projects</summary>
 
-### &emsp;&emsp;Remote Sensing & Earth Observation
+<blockquote>
+
+<details>
+<summary><b>Remote Sensing & Earth Observation</b> &nbsp;·&nbsp; 1</summary>
+
 - [MO-wetland2026](https://github.com/ShaneM73/MO-wetland2026) — Missouri wetland mapping pilot: terrain wetness, NISAR radar and drone LiDAR for Strother Creek and Barton Fen
 
-### &emsp;&emsp;Historical Geography
+</details>
+
+<details>
+<summary><b>Historical Geography</b> &nbsp;·&nbsp; 2</summary>
+
 - [European_spatiotemporal_geography](https://github.com/ShaneM73/European_spatiotemporal_geography) — 3D space–time cube of European borders and historic events since 500 BCE, in 12 languages
 - [Chinese_spatiotemporal_geography](https://github.com/ShaneM73/Chinese_spatiotemporal_geography) — 3D space–time cube of the borders, events and place names of China and its neighbours, in 4 languages
 
-### &emsp;&emsp;Geography
+</details>
+
+<details>
+<summary><b>Geography</b> &nbsp;·&nbsp; 1</summary>
+
 - [southasia-geography](https://github.com/ShaneM73/southasia-geography) — South Asia in Relief: a 3D teaching module on the region's landforms, monsoon, languages, religion, history, cities and environment, with guided map tours and a quiz ([launch](https://shanem73.github.io/southasia-geography/))
 
-### &emsp;&emsp;Campus Atlases
+</details>
+
+<details>
+<summary><b>Campus Atlases</b> &nbsp;·&nbsp; 3</summary>
+
 - [msu-campus-atlas](https://github.com/ShaneM73/msu-campus-atlas) — 3D infographic of the Missouri State campus, built from the campus SketchUp model
 - [msu-campus-atlas-2026](https://github.com/ShaneM73/msu-campus-atlas-2026) — 3D atlas of the Missouri State campus, built from current OpenStreetMap data
 - [oakland-campus-atlas](https://github.com/ShaneM73/oakland-campus-atlas) — 3D atlas of Oakland, Pittsburgh, comparing the Pitt and Carnegie Mellon campuses
 
-### &emsp;&emsp;3D Modeling
+</details>
+
+<details>
+<summary><b>3D Modeling</b> &nbsp;·&nbsp; 8</summary>
+
 - [Blunt_hall_3D](https://github.com/ShaneM73/Blunt_hall_3D) — web viewer for handheld LiDAR scans of Blunt Hall: point clouds, SLAM floor plans and a 3D mesh
 - [computer-graphics-explorables](https://github.com/ShaneM73/computer-graphics-explorables) — step-through teaching modules on ray tracing and Gaussian splatting
 - [Arch-SL](https://github.com/ShaneM73/Arch-SL) — see-through 3D model of the St. Louis Gateway Arch, built from its true catenary equation: brushed-stainless finish, X-ray and cutaway views of the double skin, tendons, trams and stairs, and a replay of its 1963–65 construction ([launch](https://shanem73.github.io/Arch-SL/))
@@ -29,51 +50,105 @@ A map of my own projects, grouped by theme.
 - [Bamboo-Lab-X2D-printer](https://github.com/ShaneM73/Bamboo-Lab-X2D-printer) — interactive 3D model of the Bambu Lab X2D dual-nozzle printer with its AMS 2 Pro, built to published dimensions: exploded and single-part views, animations of the nozzle switch, filament paths and chamber airflow, and a simulated print job from app to finished part ([launch](https://shanem73.github.io/Bamboo-Lab-X2D-printer/))
 - [volvo-xc90](https://github.com/ShaneM73/volvo-xc90) — see-through 3D model of the Volvo XC90, sized to its published dimensions: the 2016 Inscription T6 AWD and the 2026 T8 plug-in hybrid, with X-ray and exploded views of 50-plus mechanical and electrical parts, animated fuel, torque and electricity flows, and each year's factory paint colours ([launch](https://shanem73.github.io/volvo-xc90/))
 
-### &emsp;&emsp;Economic Landscape
+</details>
+
+<details>
+<summary><b>Economic Landscape</b> &nbsp;·&nbsp; 2</summary>
+
 - [job-market-map](https://github.com/ShaneM73/job-market-map) — 3D map of the 2026 US labor market and the top hubs for geospatial jobs, with a research report
 - [market-pulse-dashboard](https://github.com/ShaneM73/market-pulse-dashboard) — S&P 500, Dow and Nasdaq-100 heat maps plus a 3D map of where index companies are headquartered
 
-### &emsp;&emsp;Social GIS
+</details>
+
+<details>
+<summary><b>Social GIS</b> &nbsp;·&nbsp; 2</summary>
+
 - [world-news-globe](https://github.com/ShaneM73/world-news-globe) — 3D globe of the day's biggest news stories, updated automatically every day from GDELT
 - [Springfield-flow](https://github.com/ShaneM73/Springfield-flow) — 3D space–time cube of commuting flows in the Springfield, MO metro, 2002–2024, from LEHD LODES: in-state and out-of-state commuters, job centres and commuting communities ([launch](https://shanem73.github.io/Springfield-flow/))
 
-### &emsp;&emsp;GEO 360 Aerial Photo Interpretation
+</details>
+
+<details>
+<summary><b>GEO 360 Aerial Photo Interpretation</b> &nbsp;·&nbsp; 2</summary>
+
 - [color-theory](https://github.com/ShaneM73/color-theory) — Color Theory Lab: additive and subtractive color, color models and perception in eight interactive steps
 - [GEO360-courseware](https://github.com/ShaneM73/GEO360-courseware) — eight interactive labs from similar triangles and spherical geometry to GPS, drone mission planning, relief displacement and stereo parallax ([launch](https://shanem73.github.io/GEO360-courseware/))
 
-### &emsp;&emsp;GEO 551/651 Remote Sensing
+</details>
+
+<details>
+<summary><b>GEO 551/651 Remote Sensing</b> &nbsp;·&nbsp; 2</summary>
+
 - [satellites](https://github.com/ShaneM73/satellites) — Eyes on Earth: a 3D tour of today's Earth observation satellites, their orbits and missions
 - [blackbody-radiation](https://github.com/ShaneM73/blackbody-radiation) — interactive Planck curve showing Wien's law, the Stefan–Boltzmann law and the ultraviolet catastrophe
 
-### &emsp;&emsp;GEO 572/672 Photogrammetry and LiDAR
+</details>
+
+<details>
+<summary><b>GEO 572/672 Photogrammetry and LiDAR</b> &nbsp;·&nbsp; 2</summary>
+
 - [open-photogrammetry-lab](https://github.com/ShaneM73/open-photogrammetry-lab) — browser-based photogrammetry course with 3D demos and labs, from interior orientation to orthophotos
 - [LiDAR-Principles-Practice](https://github.com/ShaneM73/LiDAR-Principles-Practice) — LiDAR principles and practice course (in progress)
 
-### &emsp;&emsp;GIS
+</details>
+
+<details>
+<summary><b>GIS</b> &nbsp;·&nbsp; 2</summary>
+
 - [graph-theory](https://github.com/ShaneM73/graph-theory) — Graph Algorithms Lab: ten 3D step-through modules on BFS, DFS, topological sort, strongly connected components, minimum spanning trees and shortest paths, with lecture notes
 - [GIS-Day-2026](https://github.com/ShaneM73/GIS-Day-2026) — Introduction to GeoAI: an interactive 3D talk for GIS Day 2026 on reality capture, Segment Anything, Earth embeddings, H3, digital-twin forecasting and GIS agents ([launch](https://shanem73.github.io/GIS-Day-2026/))
 
-## 💧 Hydrology & Water Simulation
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>💧 Hydrology & Water Simulation</b> &nbsp;·&nbsp; 1 project</summary>
+
 - [virtual-sandbox](https://github.com/ShaneM73/virtual-sandbox) — AR Sandbox moved into the browser and VR: shape terrain and watch contours and water flow in real time
 
-## 📐 Mathematics & Physics
+</details>
+
+<details>
+<summary><b>📐 Mathematics & Physics</b> &nbsp;·&nbsp; 3 projects</summary>
+
 - [Quaternion-Quantum-computing](https://github.com/ShaneM73/Quaternion-Quantum-computing) — two-module course linking Hamilton's quaternions to qubits and quantum gates
 - [quantum-theory](https://github.com/ShaneM73/quantum-theory) — Quantum Theory Labs: four 3D labs from quaternions and Hopf fibers to quantum gates and entanglement, with a WebXR VR version (English / Español) ([launch](https://shanem73.github.io/quantum-theory/))
 - [Rubik-cube](https://github.com/ShaneM73/Rubik-cube) — interactive 3D Rubik's cube showing the linear algebra and group theory behind it, with a step-by-step solving guide ([launch](https://shanem73.github.io/Rubik-cube/))
 
-## 🎵 Music Analysis
+</details>
+
+<details>
+<summary><b>🎵 Music Analysis</b> &nbsp;·&nbsp; 1 project</summary>
+
 - [harmony-space-time](https://github.com/ShaneM73/harmony-space-time) — how chord use changed across 3,539 pieces from 1565 to 1980s pop, mapped in a 3D space–time cube
 
-## 🎨 Visualization & Graphics
+</details>
+
+<details>
+<summary><b>🎨 Visualization & Graphics</b> &nbsp;·&nbsp; 2 projects</summary>
+
 - [Visualizer](https://github.com/ShaneM73/Visualizer) — Streamlit playground for 2D and 3D linear transformations, eigenvectors and SVD
 - [Visualizer2026-WebXR](https://github.com/BM-Studio-2026/Visualizer2026-WebXR) — SVD, PCA and least squares you can step inside in VR (Meta Quest / WebXR), by BM-Studio-2026
 
-## 🤖 AI Models
+</details>
+
+<details>
+<summary><b>🤖 AI Models</b> &nbsp;·&nbsp; 4 projects</summary>
+
 - [inside-alphazero](https://github.com/ShaneM73/inside-alphazero) — 3D walk-through of AlphaZero's chess neural network, one move at a time
 - [diffusion-models-demo](https://github.com/ShaneM73/diffusion-models-demo) — interactive guide to how diffusion models turn random noise into images (English / 中文)
 - [cnn-model](https://github.com/ShaneM73/cnn-model) — Inside a CNN: a small trained convolutional network in 3D, with a feature atlas of every filter and a shower analogy for back-propagation ([launch](https://shanem73.github.io/cnn-model/))
 - [attention](https://github.com/ShaneM73/attention) — The Attention Party: the Transformer attention mechanism as a 3D speed-dating ballroom, where guests' Query, Key and Value decide who listens to whom, with Classic and Realistic modes and a PCA view of oversmoothing ([launch](https://shanem73.github.io/attention/))
 
-## 🩻 Medical AI
+</details>
+
+<details>
+<summary><b>🩻 Medical AI</b> &nbsp;·&nbsp; 2 projects</summary>
+
 - [MedSAM-CXR-Lung-Masking](https://github.com/ShaneM73/MedSAM-CXR-Lung-Masking) — code for a study of how MedSAM lung masking affects multi-label chest X-ray classification
 - [ivm-velocimetry](https://github.com/ShaneM73/ivm-velocimetry) — measuring white- and red-blood-cell speeds in intravital microscopy videos of mouse microvessels
+
+</details>
