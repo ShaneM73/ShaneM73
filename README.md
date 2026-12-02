@@ -3,7 +3,7 @@
 A map of my own projects, grouped by theme. Click a category to expand it.
 
 <details>
-<summary><b>🌍 Geospatial Science</b> &nbsp;·&nbsp; 27 projects</summary>
+<summary><b>🌍 Geospatial Science</b> &nbsp;·&nbsp; 28 projects</summary>
 
 <blockquote>
 
@@ -65,6 +65,13 @@ A map of my own projects, grouped by theme. Click a category to expand it.
 
 - [world-news-globe](https://github.com/ShaneM73/world-news-globe) — 3D globe of the day's biggest news stories, updated automatically every day from GDELT
 - [Springfield-flow](https://github.com/ShaneM73/Springfield-flow) — 3D space–time cube of commuting flows in the Springfield, MO metro, 2002–2024, from LEHD LODES: in-state and out-of-state commuters, job centres and commuting communities ([launch](https://shanem73.github.io/Springfield-flow/))
+
+</details>
+
+<details>
+<summary><b>GeoInt</b> &nbsp;·&nbsp; 1</summary>
+
+- [mideast-2026](https://github.com/ShaneM73/mideast-2026) — Mideast INT 2026: open-source situational awareness for the Middle East, with live aircraft, AIS and Sentinel-1 radar ship detections, GDELT news hotspots, Strait of Hormuz status and Sentinel-1/2 before/after change screening with a swipe comparator, updated automatically by GitHub Actions ([launch](https://shanem73.github.io/mideast-2026/))
 
 </details>
 
