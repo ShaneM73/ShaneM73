@@ -71,7 +71,7 @@ A map of my own projects, grouped by theme. Click a category to expand it.
 <details>
 <summary><b>GeoInt</b> &nbsp;·&nbsp; 1</summary>
 
-- [mideast-2026](https://github.com/ShaneM73/mideast-2026) — Mideast INT 2026: open-source situational awareness for the Middle East, with live aircraft, AIS and Sentinel-1 radar ship detections, GDELT news hotspots, Strait of Hormuz status and Sentinel-1/2 before/after change screening with a swipe comparator, updated automatically by GitHub Actions ([launch](https://shanem73.github.io/mideast-2026/))
+- [mideast-2026](https://github.com/ShaneM73/mideast-2026) — Mideast INT 2026: open-source situational awareness for the Middle East, with live aircraft, AIS and Sentinel-1 radar ship detections, GDELT news hotspots, Strait of Hormuz status and Sentinel-1/2 before/after change screening with a swipe comparator; data are refreshed on demand by GitHub Actions workflows ([launch](https://shanem73.github.io/mideast-2026/))
 
 </details>
 
