@@ -39,7 +39,7 @@ A map of my own projects, grouped by theme. Click a category to expand it.
 </details>
 
 <details>
-<summary><b>3D Modeling</b> &nbsp;·&nbsp; 8</summary>
+<summary><b>3D Modeling</b> &nbsp;·&nbsp; 9</summary>
 
 - [Blunt_hall_3D](https://github.com/ShaneM73/Blunt_hall_3D) — web viewer for handheld LiDAR scans of Blunt Hall: point clouds, SLAM floor plans and a 3D mesh
 - [computer-graphics-explorables](https://github.com/ShaneM73/computer-graphics-explorables) — step-through teaching modules on ray tracing and Gaussian splatting
