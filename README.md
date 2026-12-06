@@ -3,7 +3,7 @@
 A map of my own projects, grouped by theme. Click a category to expand it.
 
 <details>
-<summary><b>🌍 Geospatial Science</b> &nbsp;·&nbsp; 28 projects</summary>
+<summary><b>🌍 Geospatial Science</b> &nbsp;·&nbsp; 29 projects</summary>
 
 <blockquote>
 
@@ -49,6 +49,7 @@ A map of my own projects, grouped by theme. Click a category to expand it.
 - [piano-recording](https://github.com/ShaneM73/piano-recording) — 3D layout of a solo piano recording in Missouri State's C. Minor Recital Hall: Steinway concert grand, two Zoom H6 recorders and an AKG C214 pair, with pickup fields, a slow-motion sound-wave simulation, and a setup and DaVinci Resolve guide ([launch](https://shanem73.github.io/piano-recording/))
 - [Bamboo-Lab-X2D-printer](https://github.com/ShaneM73/Bamboo-Lab-X2D-printer) — interactive 3D model of the Bambu Lab X2D dual-nozzle printer with its AMS 2 Pro, built to published dimensions: exploded and single-part views, animations of the nozzle switch, filament paths and chamber airflow, and a simulated print job from app to finished part ([launch](https://shanem73.github.io/Bamboo-Lab-X2D-printer/))
 - [volvo-xc90](https://github.com/ShaneM73/volvo-xc90) — see-through 3D model of the Volvo XC90, sized to its published dimensions: the 2016 Inscription T6 AWD and the 2026 T8 plug-in hybrid, with X-ray and exploded views of 50-plus mechanical and electrical parts, animated fuel, torque and electricity flows, and each year's factory paint colours ([launch](https://shanem73.github.io/volvo-xc90/))
+- [Hongyadong](https://github.com/ShaneM73/Hongyadong) — explorable 3D night scene of Hongyadong in Chongqing: stilt houses glowing gold above the Jialing River, built around a reference model of the main building, with river reflections, cruise boats, the Qiansimen Bridge and the city skyline in the fog (English / 中文) ([launch](https://shanem73.github.io/Hongyadong/))
 
 </details>
 
