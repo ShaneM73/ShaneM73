@@ -113,9 +113,10 @@ A map of my own projects, grouped by theme. Click a category to expand it.
 </details>
 
 <details>
-<summary><b>💧 Hydrology & Water Simulation</b> &nbsp;·&nbsp; 1 project</summary>
+<summary><b>💧 Hydrology & Water Simulation</b> &nbsp;·&nbsp; 2 projects</summary>
 
 - [virtual-sandbox](https://github.com/ShaneM73/virtual-sandbox) — AR Sandbox moved into the browser and VR: shape terrain and watch contours and water flow in real time
+- [Darcy-law](https://github.com/ShaneM73/Darcy-law) — two linked 3D apps on groundwater flow: Darcy's sand column with horizontal, downward and upward flow, piezometers and a quick-sand check, and What Sets K?, which builds hydraulic conductivity from grain size, sorting, porosity and fluid, with a layered-aquifer view of anisotropy ([launch](https://shanem73.github.io/Darcy-law/))
 
 </details>
 
