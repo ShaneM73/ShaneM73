@@ -121,6 +121,13 @@ A map of my own projects, grouped by theme. Click a category to expand it.
 </details>
 
 <details>
+<summary><b>⚙️ Engineering</b> &nbsp;·&nbsp; 1 project</summary>
+
+- [Fourier-transform](https://github.com/ShaneM73/Fourier-transform) — Fourier transform, from a line to a volume: 18 interactive lessons from 1D signals to 2D images and 3D volumes, with epicycles, the DFT, aliasing, image spectra and phase, JPEG's 8×8 DCT, CT projection–slice and 3D reciprocal space, every equation explained symbol by symbol ([launch](https://shanem73.github.io/Fourier-transform/))
+
+</details>
+
+<details>
 <summary><b>📐 Mathematics & Physics</b> &nbsp;·&nbsp; 3 projects</summary>
 
 - [Quaternion-Quantum-computing](https://github.com/ShaneM73/Quaternion-Quantum-computing) — two-module course linking Hamilton's quaternions to qubits and quantum gates
