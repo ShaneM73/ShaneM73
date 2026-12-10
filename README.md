@@ -3,7 +3,7 @@
 A map of my own projects, grouped by theme. Click a category to expand it.
 
 <details>
-<summary><b>🌍 Geospatial Science</b> &nbsp;·&nbsp; 29 projects</summary>
+<summary><b>🌍 Geospatial Science</b> &nbsp;·&nbsp; 30 projects</summary>
 
 <blockquote>
 
@@ -89,6 +89,7 @@ A map of my own projects, grouped by theme. Click a category to expand it.
 
 - [satellites](https://github.com/ShaneM73/satellites) — Eyes on Earth: a 3D tour of today's Earth observation satellites, their orbits and missions
 - [blackbody-radiation](https://github.com/ShaneM73/blackbody-radiation) — interactive Planck curve showing Wien's law, the Stefan–Boltzmann law and the ultraviolet catastrophe
+- [SAR-principle](https://github.com/ShaneM73/SAR-principle) — SAR, Taken Apart: an X-ray and exploded 3D model of a radar satellite, then imaging geometry, chirp pulse compression, the synthetic aperture, Doppler phase history and a live range–Doppler focusing simulation ([launch](https://shanem73.github.io/SAR-principle/))
 
 </details>
 
