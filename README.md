@@ -3,7 +3,7 @@
 A map of my own projects, grouped by theme. Click a category to expand it.
 
 <details>
-<summary><b>🌍 Geospatial Science</b> &nbsp;·&nbsp; 30 projects</summary>
+<summary><b>🌍 Geospatial Science</b> &nbsp;·&nbsp; 31 projects</summary>
 
 <blockquote>
 
@@ -39,7 +39,7 @@ A map of my own projects, grouped by theme. Click a category to expand it.
 </details>
 
 <details>
-<summary><b>3D Modeling</b> &nbsp;·&nbsp; 9</summary>
+<summary><b>3D Modeling</b> &nbsp;·&nbsp; 10</summary>
 
 - [Blunt_hall_3D](https://github.com/ShaneM73/Blunt_hall_3D) — web viewer for handheld LiDAR scans of Blunt Hall: point clouds, SLAM floor plans and a 3D mesh
 - [computer-graphics-explorables](https://github.com/ShaneM73/computer-graphics-explorables) — step-through teaching modules on ray tracing and Gaussian splatting
@@ -50,6 +50,7 @@ A map of my own projects, grouped by theme. Click a category to expand it.
 - [Bamboo-Lab-X2D-printer](https://github.com/ShaneM73/Bamboo-Lab-X2D-printer) — interactive 3D model of the Bambu Lab X2D dual-nozzle printer with its AMS 2 Pro, built to published dimensions: exploded and single-part views, animations of the nozzle switch, filament paths and chamber airflow, and a simulated print job from app to finished part ([launch](https://shanem73.github.io/Bamboo-Lab-X2D-printer/))
 - [volvo-xc90](https://github.com/ShaneM73/volvo-xc90) — see-through 3D model of the Volvo XC90, sized to its published dimensions: the 2016 Inscription T6 AWD and the 2026 T8 plug-in hybrid, with X-ray and exploded views of 50-plus mechanical and electrical parts, animated fuel, torque and electricity flows, and each year's factory paint colours ([launch](https://shanem73.github.io/volvo-xc90/))
 - [Chongqing](https://github.com/ShaneM73/Chongqing) — Chongqing in 3D: a terrain map of the Mountain City's nine core districts, built from SRTM elevation with traced rivers, district boundaries and Sentinel-2 imagery, that opens onto four explorable scenes: downtown's 24,000 buildings and river bridges by day or night; the Hongyadong stilt houses at night above the Jialing River; Kuixinglou, the plaza on the 22nd floor with sky bridges over a 65.8 m drop; and Liziba Station, where you ride the monorail through a 19-storey apartment block (English / 中文) ([launch](https://shanem73.github.io/Chongqing/))
+- [OceanTerminus](https://github.com/ShaneM73/OceanTerminus) — The Ocean Terminus: an explorable anime-style 3D scene of a seaside railway station, where a retro electric train runs on rails submerged in a clear shallow sea: procedurally modelled train, station, cherry trees, torii and lighthouse, a custom water shader with refraction, reflection and caustics, five times of day from clear afternoon to starry night and drizzle, and cinematic, stroll, follow-train and carriage cameras, all in one offline HTML file (English / 中文) ([launch](https://shanem73.github.io/OceanTerminus/))
 
 </details>
 
